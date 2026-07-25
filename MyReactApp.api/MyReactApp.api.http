@@ -1,0 +1,8 @@
+@baesUrl = http://localhost:7237
+@cityId = 1
+@pointOfInterestId = 1
+
+GET {{baesUrl}}/api/cities
+Accept: application/json
+
+###
